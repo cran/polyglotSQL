@@ -1,6 +1,6 @@
 Package: polyglotSQL
 Title: SQL Parsing, Analysis and Dialect Translation
-Version: 0.1.3
+Version: 0.1.4
 Authors@R: c(
     person("André", "Leite", email = "leite@castlab.org", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0002-4718-9766")),
@@ -14,6 +14,9 @@ Authors@R: c(
            comment = c(ORCID = "0000-0002-1216-8674")),
     person("Júlia", "Nascimento Barreto", email = "juliabarreto@gd.seplag.pe.gov.br", role = "aut",
            comment = c(ORCID = "0009-0004-2851-7770")),
+    person("Hortênsia", "Nunes Braz de Oliveira",
+           email = "hortensia.nunes@condepefidem.pe.gov.br", role = "aut",
+           comment = c(ORCID = "0009-0002-3638-7211")),
     person("Tobias", "Müller", , "github@tobilg.com", role = "cph",
            comment = "Author of the bundled 'polyglot-sql' Rust crate (Polyglot project)"),
     person("Toby", "Mao", role = "cph",
@@ -38,7 +41,7 @@ Depends: R (>= 4.2)
 Imports: cli, jsonlite
 Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
 VignetteBuilder: knitr
-Config/polyglotSQL/upstream: 0.14.1
+Config/polyglotSQL/upstream: 0.14.6
 Config/rextendr/version: 0.5.0
 Config/testthat/edition: 3
 Encoding: UTF-8
@@ -46,7 +49,7 @@ Language: en-US
 RoxygenNote: 8.0.0
 SystemRequirements: Cargo (Rust's package manager), rustc >= 1.88.0, xz
 NeedsCompilation: yes
-Packaged: 2026-11-09 13:13:05 UTC; leite
+Packaged: 2026-12-14 12:06:51 UTC; leite
 Author: André Leite [aut, cre] (ORCID: <https://orcid.org/0000-0002-4718-9766>),
   Marcos Wasiliew [aut] (ORCID: <https://orcid.org/0009-0004-4694-3159>),
   Hugo Vasconcelos [aut] (ORCID: <https://orcid.org/0000-0001-6249-0920>),
@@ -54,6 +57,8 @@ Author: André Leite [aut, cre] (ORCID: <https://orcid.org/0000-0002-4718-9766>)
   Diogo Bezerra [aut] (ORCID: <https://orcid.org/0000-0002-1216-8674>),
   Júlia Nascimento Barreto [aut] (ORCID:
     <https://orcid.org/0009-0004-2851-7770>),
+  Hortênsia Nunes Braz de Oliveira [aut] (ORCID:
+    <https://orcid.org/0009-0002-3638-7211>),
   Tobias Müller [cph] (Author of the bundled 'polyglot-sql' Rust crate
     (Polyglot project)),
   Toby Mao [cph] (Author of SQLGlot, from which Polyglot is derived),
@@ -61,4 +66,4 @@ Author: André Leite [aut, cre] (ORCID: <https://orcid.org/0000-0002-4718-9766>)
     inst/COPYRIGHTS)
 Maintainer: André Leite <leite@castlab.org>
 Repository: CRAN
-Date/Publication: 2026-11-10 09:50:02 UTC
+Date/Publication: 2026-12-14 13:40:02 UTC

@@ -353,7 +353,7 @@ rewrites them structurally:</p>
 <span id="cb2-3"><a href="#cb2-3" tabindex="-1"></a>  <span class="st">&quot;SELECT IFNULL(a, b), DATE_FORMAT(d, &#39;%Y-%m-%d&#39;) FROM t LIMIT 5&quot;</span>,</span>
 <span id="cb2-4"><a href="#cb2-4" tabindex="-1"></a>  <span class="at">from =</span> <span class="st">&quot;mysql&quot;</span>, <span class="at">to =</span> <span class="st">&quot;postgres&quot;</span></span>
 <span id="cb2-5"><a href="#cb2-5" tabindex="-1"></a>)</span>
-<span id="cb2-6"><a href="#cb2-6" tabindex="-1"></a><span class="co">#&gt; [1] &quot;SELECT COALESCE(a, b), TO_CHAR(d, &#39;%Y-%m-%d&#39;) FROM t LIMIT 5&quot;</span></span>
+<span id="cb2-6"><a href="#cb2-6" tabindex="-1"></a><span class="co">#&gt; [1] &quot;SELECT COALESCE(a, b), TO_CHAR(d, &#39;YYYY-MM-DD&#39;) FROM t LIMIT 5&quot;</span></span>
 <span id="cb2-7"><a href="#cb2-7" tabindex="-1"></a></span>
 <span id="cb2-8"><a href="#cb2-8" tabindex="-1"></a><span class="co"># T-SQL pagination and date functions -&gt; PostgreSQL</span></span>
 <span id="cb2-9"><a href="#cb2-9" tabindex="-1"></a><span class="fu">sql_transpile</span>(</span>
